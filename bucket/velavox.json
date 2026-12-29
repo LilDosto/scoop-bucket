@@ -1,12 +1,12 @@
 {
-    "version": "1.5.3",
+    "version":  "1.5.4",
     "description":  "Privacy-first, end-to-end encrypted desktop voice, video, and chat app built with Tauri v2, Rust, and Svelte 5.",
     "homepage":  "https://ttmadethat.shop/velavox/",
     "license":  "AGPL-3.0-or-later",
     "architecture":  {
                          "64bit":  {
-                                       "url":  "https://github.com/LilDosto/Velavox/releases/download/v1.5.3/Velavox_1.5.3_x64-setup.exe#/dl.7z",
-                                       "hash": "637102601f3c97d025607377fb80cb09a67ca3ba601b055e7954582456a6b69f"
+                                       "url":  "https://github.com/LilDosto/Velavox/releases/download/v1.5.4/Velavox_1.5.4_x64-setup.exe",
+                                       "hash":  "3165a71efcb7e29e648e031b6d26ce130f1236b93eef9314f466e7b823a1c8e7"
                                    }
                      },
     "pre_install":  "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
